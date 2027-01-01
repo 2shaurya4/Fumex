@@ -1,20 +1,50 @@
-FUMEX Rev A - bare board order settings
+FUMEX Rev A - manufacturing and assembly notes
 
-Upload:            Fumex_RevA_gerbers.zip
-Layers:            4  (F.Cu / In1.Cu = ground plane / In2.Cu / B.Cu)
-Size:              207.3 x 128.0 mm, rounded outline with a central cutout
-Thickness:         1.6 mm FR-4
-Copper:            1 oz outer, 0.5 oz inner or thicker
-Smallest track:    0.20 mm      Smallest gap: 0.15 mm
-Vias:              0.60 mm pad / 0.30 mm hole, tented (covered with solder mask)
-Finish:            ENIG (gold). Recommended for the 0.5 mm pitch parts and the
-                   bare programming pads (J5)
-Impedance control: not needed
-Solder mask:       any colour. Keep mask over the two touch sliders
-Stencil:           order both sides if using paste
+FILES
+  Fumex_RevA_gerbers.zip            bare board
+  Fumex_RevA_BOM.csv                parts, with JLCPCB/LCSC numbers and maker part numbers
+  Fumex_RevA_CPL.csv                placement file, rotations set for the JLCPCB part library
+  Fumex_RevA_assembly_drawing.pdf   back side, then front side
 
-If the fab asks:
-- The two small unplated holes beside the USB-C connector (J1) are 0.175 mm
-  from the connector pads. This is the connector maker's land pattern; OK to
-  trim the pad copper slightly.
-- The central cutout is intentional and must be routed out.
+BOARD
+  Layers:            4  (F.Cu / In1.Cu = ground plane / In2.Cu / B.Cu)
+  Size:              207.3 x 128.0 mm, rounded outline with a central cutout
+  Thickness:         1.6 mm FR-4
+  Copper:            1 oz outer, 0.5 oz inner or thicker
+  Smallest track:    0.20 mm      Smallest gap: 0.15 mm
+  Vias:              0.60 mm pad / 0.30 mm hole, tented (covered with solder mask)
+  Finish:            ENIG (gold)
+  Impedance control: not needed
+  Solder mask:       any colour. Keep mask over the two touch sliders
+
+ASSEMBLY
+  Service:           Standard PCBA, BOTH sides (not Economic)
+  Parts:             167 per board. Front = 27 LEDs only. Back = everything else
+  Build order:       back side first, front (LED) side second is suggested, so the
+                     LEDs see one reflow. Assembler may choose otherwise
+  Edge rails:        let the fab add them on the two long straight edges, and remove
+                     them after assembly. Three fiducials are on each side (FID1-FID6)
+  Through-hole:      J2, J3, J4 and the shell tabs of J1. J3, J4 need hand or selective
+                     soldering; they solder on the FRONT (LED) side, next to LEDs
+  Not parts:         J5 (programming pads), SL1, SL2 (touch pads), H1-H4, FID1-FID6
+  Moisture:          bake LEDs per the maker's label if the reel has been open
+  Confirm placement: ask for the "Confirm Parts Placement" option
+
+POLARITY TO CHECK IN THE PLACEMENT PREVIEW
+  D6-D32   LARGE pad = cathode (pad 1)
+  D3-D5    banded end = pad 1
+  C6       + = pad 1
+  U1, U3, U4-U7, U8   pin 1 dot, against the assembly drawing
+  J1       opening must face the flat left edge
+
+SUBSTITUTIONS
+  D6-D32   any CCT of Everlight 67-21S/KK7C-HxxxxxxZ15 (C385305 = 6500 K, C475394 = 5000 K).
+           Any other LED: large pad must be the cathode, under 3.2 V at 65 mA
+  C37-C39  must stay C0G/NP0
+  Q3,Q5,Q7,Q9,Q11,Q13,Q15,Q17,Q19   must stay the -40 gain group
+  U4 = AP63203 (fixed 3.3 V), U5-U7 = AP63200 (adjustable). Do not swap
+
+IF THE FAB ASKS
+  - The two small unplated holes beside J1 are 0.175 mm from the connector pads. This is
+    the connector maker's land pattern; OK to trim the pad copper slightly.
+  - The central cutout is intentional and must be routed out.
