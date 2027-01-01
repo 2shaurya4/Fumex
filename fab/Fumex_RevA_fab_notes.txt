@@ -1,0 +1,20 @@
+FUMEX Rev A - bare board order settings
+
+Upload:            Fumex_RevA_gerbers.zip
+Layers:            4  (F.Cu / In1.Cu = ground plane / In2.Cu / B.Cu)
+Size:              207.3 x 128.0 mm, rounded outline with a central cutout
+Thickness:         1.6 mm FR-4
+Copper:            1 oz outer, 0.5 oz inner or thicker
+Smallest track:    0.20 mm      Smallest gap: 0.15 mm
+Vias:              0.60 mm pad / 0.30 mm hole, tented (covered with solder mask)
+Finish:            ENIG (gold). Recommended for the 0.5 mm pitch parts and the
+                   bare programming pads (J5)
+Impedance control: not needed
+Solder mask:       any colour. Keep mask over the two touch sliders
+Stencil:           order both sides if using paste
+
+If the fab asks:
+- The two small unplated holes beside the USB-C connector (J1) are 0.175 mm
+  from the connector pads. This is the connector maker's land pattern; OK to
+  trim the pad copper slightly.
+- The central cutout is intentional and must be routed out.

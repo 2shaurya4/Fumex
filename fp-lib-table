@@ -1,0 +1,7 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "TPS2121RUXR") (type "KiCad") (uri "${KIPRJMOD}/components/TPS2121RUXR") (options "") (descr ""))
+	(lib (name "USB4105-GF-A") (type "KiCad") (uri "${KIPRJMOD}/components/USB4105_GF_A") (options "") (descr "GCT USB4105-GF-A USB-C receptacle (SnapEDA)"))
+	(lib (name "USBLC6-2SC6") (type "KiCad") (uri "${KIPRJMOD}/components/USBLC6_2SC6") (options "") (descr "ST USBLC6-2SC6 ESD array (SnapEDA)"))
+	(lib (name "Touch_Slider") (type "KiCad") (uri "${KIPRJMOD}/components/Touch_Slider.pretty") (options "") (descr "Fumex capacitive slider electrodes"))
+)

@@ -1,5 +1,7 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "USB4105-GF-A") (type "KiCad") (uri "C:/Users/Shaurya/Documents/components/USB-C Port/USB4105_GF_A/USB4105-GF-A.kicad_sym") (options "") (descr ""))
-	(lib (name "USBLC6-2SC6") (type "KiCad") (uri "C:/Users/Shaurya/Documents/components/ESD Protection/USBLC6_2SC6/USBLC6-2SC6.kicad_sym") (options "") (descr ""))
+	(lib (name "USB4105-GF-A") (type "KiCad") (uri "${KIPRJMOD}/components/USB4105_GF_A/USB4105-GF-A.kicad_sym") (options "") (descr "GCT USB4105-GF-A USB-C receptacle (SnapEDA)"))
+	(lib (name "USBLC6-2SC6") (type "KiCad") (uri "${KIPRJMOD}/components/USBLC6_2SC6/USBLC6-2SC6.kicad_sym") (options "") (descr "ST USBLC6-2SC6 ESD array (SnapEDA)"))
+	(lib (name "Fumex_lib") (type "KiCad") (uri "${KIPRJMOD}/Fumex_lib.kicad_sym") (options "") (descr "Fumex project symbols"))
+	(lib (name "TPS2121RUXR") (type "KiCad") (uri "${KIPRJMOD}/components/TPS2121RUXR/TPS2121RUXR.kicad_sym") (options "") (descr ""))
 )
